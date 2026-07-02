@@ -1,0 +1,13 @@
+{
+  "port": 8091,
+  "whisperExe": "C:\\Users\\WY_mi\\.claude\\avis\\brain\\whisper\\Release\\whisper-cli.exe",
+  "whisperServerExe": "C:\\Users\\WY_mi\\.claude\\avis\\brain\\whisper\\Release\\whisper-server.exe",
+  "whisperServerPort": 8096,
+  "whisperModel": "C:\\Users\\WY_mi\\.claude\\avis\\brain\\whisper\\models\\ggml-small.bin",
+  "language": "en",
+  "ollamaUrl": "http://localhost:11434",
+  "cleanupModel": "qwen2.5:7b",
+  "cleanupTimeoutMs": 20000,
+  "skipLlmMaxWords": 6,
+  "vocabFile": "vocab.txt"
+}

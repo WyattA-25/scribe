@@ -1,0 +1,15 @@
+# Scribe server-wide vocabulary — one term per line.
+# These words are injected into Whisper's initial prompt so it spells them
+# correctly. Clients can extend per-request with the X-Vocab header.
+Avis
+A.V.I.S.
+Wyatt
+Piper
+Ollama
+Whisper
+qwen
+JARVIS
+Obsidian
+MediaPipe
+Vite
+ESP32

@@ -1,0 +1,10 @@
+{
+  "name": "scribe",
+  "version": "0.1.0",
+  "description": "Local dictation engine — Whisper ASR + LLM transcript polish over HTTP. No cloud.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
